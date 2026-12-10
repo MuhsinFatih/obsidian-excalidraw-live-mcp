@@ -101,15 +101,15 @@ claude mcp get obsidian-excalidraw
 ### 4. Install the skill
 
 ```bash
-git clone https://github.com/MuhsinFatih/excalidraw-live-skill.git ~/dev/excalidraw-live-skill
+git clone https://github.com/MuhsinFatih/obsidian-excalidraw-live-mcp.git ~/dev/obsidian-excalidraw-live-mcp
 mkdir -p ~/.claude/skills
-cp -R ~/dev/excalidraw-live-skill/skills/excalidraw-live ~/.claude/skills/
+cp -R ~/dev/obsidian-excalidraw-live-mcp/skills/excalidraw-live ~/.claude/skills/
 ```
 
 To pick up updates with a `git pull` instead of copying again, symlink it:
 
 ```bash
-ln -s ~/dev/excalidraw-live-skill/skills/excalidraw-live ~/.claude/skills/excalidraw-live
+ln -s ~/dev/obsidian-excalidraw-live-mcp/skills/excalidraw-live ~/.claude/skills/excalidraw-live
 ```
 
 ### 5. Start drawing
