@@ -218,3 +218,7 @@ Then turn the plugin off and on in Obsidian, and reconnect the MCP server from `
 The MCP server and plugin are based on
 [MultiUpGame/mcp-obsidian-excalidraw](https://github.com/MultiUpGame/mcp-obsidian-excalidraw)
 (MIT), extended with localhost hardening and the live board watch.
+
+## License
+
+[MIT](LICENSE)
