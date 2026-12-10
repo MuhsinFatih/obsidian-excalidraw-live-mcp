@@ -1,5 +1,7 @@
 # excalidraw-live
 
+![Claude answering questions on an Excalidraw board in Obsidian, live](assets/demo.gif)
+
 A [Claude Code](https://code.claude.com) skill for drawing **together** with Claude on an
 Excalidraw board in Obsidian. You write or sketch on the board, and Claude watches and
 answers on the board, live. You don't have to switch to the chat.
@@ -7,8 +9,6 @@ answers on the board, live. You don't have to switch to the chat.
 This repo holds the skill and this setup guide. The drawing itself goes through the
 [`mcp-obsidian-excalidraw`](https://github.com/MuhsinFatih/mcp-obsidian-excalidraw)
 MCP server and Obsidian plugin, which you install alongside it.
-
-![Claude answering questions on an Excalidraw board in Obsidian, live](assets/demo.gif)
 
 ## How it fits together
 
