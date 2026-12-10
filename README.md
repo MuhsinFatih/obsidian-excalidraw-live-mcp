@@ -1,4 +1,4 @@
-# excalidraw-live
+# obsidian-excalidraw-live-mcp
 
 ![Claude answering questions on an Excalidraw board in Obsidian, live](assets/demo.gif)
 
@@ -6,7 +6,7 @@ A [Claude Code](https://code.claude.com) skill for drawing **together** with Cla
 Excalidraw board in Obsidian. You write or sketch on the board, and Claude watches and
 answers on the board, live. You don't have to switch to the chat.
 
-This repo holds the skill and this setup guide. The drawing itself goes through the
+This repo holds the `excalidraw-live` skill and this setup guide. The drawing itself goes through the
 [`mcp-obsidian-excalidraw`](https://github.com/MuhsinFatih/mcp-obsidian-excalidraw)
 MCP server and Obsidian plugin, which you install alongside it.
 
