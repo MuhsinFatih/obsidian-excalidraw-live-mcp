@@ -8,7 +8,7 @@ This repo holds the skill and this setup guide. The drawing itself goes through 
 [`mcp-obsidian-excalidraw`](https://github.com/MuhsinFatih/mcp-obsidian-excalidraw)
 MCP server and Obsidian plugin, which you install alongside it.
 
-<!-- screenshot: Claude answering a note on the board, with the progress lines beside it -->
+![Claude answering questions on an Excalidraw board in Obsidian, live](assets/demo.gif)
 
 ## How it fits together
 
